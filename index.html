@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <h2>Mini catalogo de productos</h2>
+    </header>
+    <main>
+      <section id="resumenFiltrosAgregar">
+        <div id="AgregarProductos" class="tarjetaSeccionPrincipal">
+          <p id="tituloAgregarProducto" class="tituloTarjetaSeccionPrincipal">
+            Agregar Productos
+          </p>
+          <div class="contenedorFormulario">
+            <form action="" id="formularioProductos">
+              <input
+                type="text"
+                name=""
+                id="inputNombre"
+                placeholder="Nombre"
+              />
+              <input type="text" id="inputPrecio" placeholder="Precio" />
+              <input type="text" id="inputCategoria" placeholder="Categoria" />
+              <input type="text" id="inputStock" placeholder="Stock" />
+            </form>
+            <button id="agregarProductos">Agregar</button>
+          </div>
+        </div>
+        <div id="filtros" class="tarjetaSeccionPrincipal">
+          <p id="tituloFiltro" class="tituloTarjetaSeccionPrincipal">filtros</p>
+          <div id="botonesFiltro">
+            <button class="btnFiltro">Dummy Button</button>
+          </div>
+          <!--Dummy button solo para diseño/mockup-->
+        </div>
+        <div id="resumen" class="tarjetaSeccionPrincipal">
+          <p id="tituloResumen" class="tituloTarjetaSeccionPrincipal">
+            Resumen
+          </p>
+          <p>Total de producto <span id="contadorMercancia">0</span></p>
+          <p>Valor total de mercancia <span id="valorTotalMercancia">0</span></p>
+        </div>
+      </section>
+      <section id="productos">
+
+        <div class="tarjetaProducto">
+          <h2 class="tituloProducto">Dummy card</h1>
+          <div class="informacionProducto">
+            <p class="precioProducto">Precio:<span class="precioP"> Esta tarjeta solo es un ejemplo</span></p>
+            <p class="categoriaProducto">Categoria <span class="categoriaP">Aqui iran los productos guardados desde el formulario</span></p>
+            <p class="stockProducto"><span class="stockP">Se iran agregando automaticamente</span></p>
+          </div>
+        </div>
+       
+      
+       
+       
+       
+      </section>
+    </main>
+  </body>
+  <script src="./script.js"></script>
+</html>

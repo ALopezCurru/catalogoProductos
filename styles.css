@@ -1,0 +1,136 @@
+/* General */
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #515965;
+}
+body {
+  background-color: #eef0f5;
+}
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #e3e4e8;
+  height: 50px;
+}
+
+/* Seccion: ResumenFiltrosAgregar */
+#resumenFiltrosAgregar {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: auto auto;
+  gap: 2rem;
+  place-items: center;
+  padding: 3%;
+}
+/*1.  Tarjetas */
+.tarjetaSeccionPrincipal {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1%;
+  border: 1px solid #e3e4e8;
+  background-color: white;
+  border-radius: 6px;
+}
+.contenedorFormulario {
+  margin-top: 2%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+#formularioProductos {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+}
+input {
+  margin: 1%;
+  height: 30px;
+  border: 1px solid #e3e4e8;
+}
+.tituloTarjetaSeccionPrincipal {
+  border-bottom: 1px solid #e6e7ec;
+  width: 100%;
+}
+
+#AgregarProductos {
+  grid-column: 1/2;
+  grid-row: 1/3;
+}
+
+#filtros {
+  grid-column: 2 /3;
+  grid-row: 1/2;
+}
+#resumen {
+  grid-column: 2/3;
+  grid-row: 2/3;
+}
+#agregarProductos {
+  width: 25%;
+  height: 2rem;
+}
+#botonesFiltro {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto;
+  place-items: center;
+  margin-top: 1%;
+}
+#tituloResumen {
+  margin-bottom: 1%;
+}
+.btnFiltro {
+  height: 2rem;
+  width: 95%;
+}
+/* Productos */
+#productos {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: auto;
+  gap: 0.5rem;
+  place-items: center;
+}
+.tarjetaProducto {
+  width: 90%;
+  background-color: white;
+  height: auto;
+  border-radius: 6px;
+  grid-column: auto;
+  grid-row: auto;
+}
+.tituloProducto {
+  padding: 3%;
+  border-bottom: 1px solid #e6e7ec;
+  margin-bottom: 1%;
+}
+.informacionProducto {
+  padding: 3%;
+}
+/* Media Query */
+@media (max-width: 700px) {
+  #resumenFiltrosAgregar {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 1rem;
+  }
+  #AgregarProductos,
+  #filtros,
+  #resumen {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
